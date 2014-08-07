@@ -1,4 +1,4 @@
-When we start to write applications, we are generally using database platforms (Mysql, Oracle etc...). And then do some operations data that on database. We are convert to object from data that on database. The most important point. Convert to object, than use simple it.
+When we start to write applications, we are generally using database platforms. And then do some operations data that on database. We are convert to object from data that on database. The most important point. Convert to object, than use simple it.
 
 **Features**
 
