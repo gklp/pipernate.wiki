@@ -4,7 +4,7 @@ When we start to write applications, we are generally using database platforms. 
 
 **1. CriteriaAPI**
 
-You don't write no more, nativee sql query. Criteria API helps you. You should first try update, insert and delete.
+You don't write no more, native sql query. Criteria API helps to you. 
 
 * CriteriaApiDelete 
 * CriteriaApiUpdate 
