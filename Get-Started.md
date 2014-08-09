@@ -56,9 +56,10 @@ class members extends Model{
 
 
 
-**5.1) For functions (MemberFunctions.php)**
+**5.1) For functions**
 
 ```PHP
+ //member.functions.php
  require_once '../system/DbService.php';  // core service class
  require_once MODELPATH.'members.php';    // model, at /models folders
   
@@ -83,6 +84,7 @@ var_dump(get_member(1)); //for testing
 **5.2) For Classes (MemberServices.php)**
 
 ```PHP
+//member.service.php
 require_once '../system/DbService.php';  // core service class
 require_once MODELPATH.'members.php';    // model, at /models folders
 
