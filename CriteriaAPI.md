@@ -24,22 +24,14 @@ The Model and criteria of the object once to create and use it all the time. Cri
 
 For the following examples, the above objects were taken as base.
 
-| CriteriaAPI   | Criteria Syntax                                         | Usage |
-| ------------- |---------------------------------------------------------|-------|
-| where         | where($column, $value)                                  | ````PHP
-$criteria->where("id", 1);
-$criteria->where("id>", 1); 
-$criteria->where("id<", 1); 
-$criteria->where("id<>", 1);
-$criteria->where("id<=", 1); 
-$criteria->where("id>=", 1);
-$criteria->where("id!=", 1);
-```` |
-| limit         | limit($limitFrom, $limitCount)                          |   $12 |
-| orderBy       | orderBy($column, $orderType = "ASC") // default ASC     |    $1 |
-| distinct      | distinct($column, $alias = null)                        |    $1 |
-| count         | count($column, $alias = null)                           |    $1 |
-| sum           | sum($column, $alias = null)                             |    $1 |
-| fields        | fields($columns, $alias = null)                         |    $1 |
-| in            | in($columnName, $inParameters)                          |    $1 |
-| like          | like($columnName, $likeParameter)                       |    $1 |
+| CriteriaAPI   | Criteria Syntax                                         |
+| ------------- |---------------------------------------------------------|
+| where         | where($column, $value)                                  | 
+| limit         | limit($limitFrom, $limitCount)                          |
+| orderBy       | orderBy($column, $orderType = "ASC") // default ASC     |
+| distinct      | distinct($column, $alias = null)                        |
+| count         | count($column, $alias = null)                           |  
+| sum           | sum($column, $alias = null)                             |    
+| fields        | fields($columns, $alias = null)                         |    
+| in            | in($columnName, $inParameters)                          |   
+| like          | like($columnName, $likeParameter)                       |   
