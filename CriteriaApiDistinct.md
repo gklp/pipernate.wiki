@@ -14,7 +14,7 @@ $criteria->distinct("name");
         
 print_r($dbservice->select($criteria));
    
-$criteria->distinct("name","ALIAS_NAME"); //alias ile birlikte
+$criteria->distinct("name","ALIAS_NAME"); //with alias
    
 print_r($dbservice->select($criteria));
 ```
