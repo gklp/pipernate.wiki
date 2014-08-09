@@ -104,3 +104,31 @@ class member_service extends DbService {
 
 var_dump(get_member(1));//for testing
 ```
+
+6) Result
+
+```PHP
+
+object(ArrayList)#14 (1) {
+  ["arrayList:private"]=>
+  array(1) {
+    [0]=>
+    object(members)#15 (4) {
+      ["id"]=>
+      string(1) "1"
+      ["name"]=>
+      string(7) "Gökalp"
+      ["className:private"]=>
+      string(7) "members"
+      ["classVars:private"]=>
+      array(2) {
+        [0]=>
+        string(2) "id"
+        [1]=>
+        string(4) "name"
+      }
+    }
+  }
+}
+
+```
