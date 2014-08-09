@@ -34,8 +34,6 @@ Do not this manuel, we has just written a tool for classes of models. That's nam
  //$m->mapDatabase();          // or whole tables to model class
 ```
 
-
-
 4) Check your model folders, "/models". We have created a model for table of members, it is looking like this.
 ```PHP
 //members.php
@@ -54,9 +52,7 @@ class members extends Model{
 
 5) Also, there are two options in here. You can write functions or classes for service layer.
 
-
-
-**5.1) For functions**
+5.1) For functions
 
 ```PHP
  //member.functions.php
@@ -79,9 +75,7 @@ class members extends Model{
 var_dump(get_member(1)); //for testing
 ```
 
-
-
-**5.2) For Classes (MemberServices.php)**
+5.2) For Classes
 
 ```PHP
 //member.service.php
