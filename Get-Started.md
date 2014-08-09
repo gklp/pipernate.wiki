@@ -5,6 +5,8 @@ First of all, you must download source on Github.
 
 1) Create your database and tables. Pipernate supports Mysql Driver for now.
 
+
+
 2) Edit your Config.php file.
 
 ```PHP
@@ -20,6 +22,8 @@ public $dbname          = "";              //database isminiz.
 public $dbCharset       = "UTF8";          //chartset önerilen UTF8
 ```
 
+
+
 3) If you connects successfuly to database, you must create your table object. 
 Do not this manuel, we has just written a tool for classes of models. That's name is ModelCreator.php, you can find it in **system/modelcreator/ModelCreator.php**.
 
@@ -29,6 +33,8 @@ Do not this manuel, we has just written a tool for classes of models. That's nam
  $m->mapTables();                
  //$m->mapDatabase();          // or whole tables to model class
 ```
+
+
 
 4) Check your model folders, "/models". We have created a model for table of members, it is looking like this.
 ```PHP
@@ -44,9 +50,13 @@ class members extends Model{
 }
 ```
 
+
+
 5) Also, there are two options in here. You can write functions or classes for service layer.
 
-**5.1) For functions (MemberFunctions) **
+
+
+5.1) For functions (MemberFunctions)
 
 ```PHP
  require_once '../system/DbService.php';  // core service class
@@ -67,10 +77,12 @@ class members extends Model{
       } 
     }
    
-var_dump(get_member(1)); for testing
+var_dump(get_member(1)); //for testing
 ```
 
-**5.2) For Classes (MemberServices) **
+
+
+5.2) For Classes (MemberServices)
 
 ```PHP
 require_once '../system/DbService.php';  // core service class
