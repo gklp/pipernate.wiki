@@ -38,8 +38,7 @@ For the following examples, the above objects were taken as base.
 
 Basic usage examples,
 
-_where_
-
+_where_ more detail >
 ```PHP
 $criteria->where("id", 1);
 $criteria->where("id>", 1);
@@ -49,3 +48,17 @@ $criteria->where("id<=", 1);
 $criteria->where("id>=", 1);
 $criteria->where("id!=", 1);
 ```
+
+_limit_  more detail >
+
+```PHP
+$criteria->limit(0, 10);
+```  
+
+_orderBy_ more detail >
+
+```PHP
+  $criteria->orderBy("id", "DESC");
+```  
+
+_distinct_ more detail >
