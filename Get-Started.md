@@ -45,7 +45,8 @@ class members extends Model{
 ```
 
 5) Also, there are two options in here. You can write functions or classes for service layer.
-5.1) For functions
+
+**5.1) For functions (MemberFunctions) **
 
 ```PHP
  require_once '../system/DbService.php';  // core service class
@@ -66,10 +67,10 @@ class members extends Model{
       } 
     }
    
-    var_dump(get_member(1)); for testing
+var_dump(get_member(1)); for testing
 ```
 
-5.2) For Classes
+**5.2) For Classes (MemberServices) **
 
 ```PHP
 require_once '../system/DbService.php';  // core service class
@@ -77,21 +78,16 @@ require_once MODELPATH.'members.php';    // model, at /models folders
 
 class member_service extends DbService {
 
-    public function __construct(){
-        parent::__construct();          //initialization DbService
-    }
+  public function __construct(){
+     parent::__construct();          //initialization DbService
+  }
 
-    /**
-     *
-     * Enter description here ...
-     * @param unknown_type $id
-     */
-    public function get_user($id) {
-        $model = new members();
-        $this->criteria = new Criteria($model);
-        $this->criteria->where("id", $id);
-        return $this->select($this->criteria);
-    }
+  public function get_member($id) {
+     $model = new members();
+     $this->criteria = new Criteria($model);
+     $this->criteria->where("id", $id);
+     return $this->select($this->criteria);
+  }
 }
 
 var_dump(get_member(1));//for testing
