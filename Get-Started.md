@@ -13,7 +13,12 @@ First of all, you must download source on Github.
 
 
 ```PHP
-echo
+public $dbDriver        = "MysqlDriver";   //şuan mevcut olan
+public $dburl           = "localhost";     //%99 böyledir
+public $dbusername      = "root";          //database kullanıcı adınız.
+public $dbpassword      = "";              //database şifreniz.
+public $dbname          = "";              //database isminiz.
+public $dbCharset       = "UTF8";          //chartset önerilen UTF8
 ```
 
 
