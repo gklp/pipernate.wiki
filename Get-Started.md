@@ -56,7 +56,7 @@ class members extends Model{
 
 
 
-5.1) For functions (MemberFunctions)
+**5.1) For functions (MemberFunctions.php)**
 
 ```PHP
  require_once '../system/DbService.php';  // core service class
@@ -82,7 +82,7 @@ var_dump(get_member(1)); //for testing
 
 
 
-5.2) For Classes (MemberServices)
+**5.2) For Classes (MemberServices.php)**
 
 ```PHP
 require_once '../system/DbService.php';  // core service class
