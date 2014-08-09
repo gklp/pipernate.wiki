@@ -14,12 +14,12 @@ First of all, you must download source on Github.
 //comment for path
 //https://github.com/rckcode/pipernate/blob/master/system/Config.php
 
-public $dbDriver        = "MysqlDriver";   //şuan mevcut olan
-public $dburl           = "localhost";     //%99 böyledir
-public $dbusername      = "root";          //database kullanıcı adınız.
-public $dbpassword      = "";              //database şifreniz.
-public $dbname          = "";              //database isminiz.
-public $dbCharset       = "UTF8";          //chartset önerilen UTF8
+public $dbDriver        = "MysqlDriver";   //Driver Name
+public $dburl           = "localhost";     //%99 like this
+public $dbusername      = "root";          //database name.
+public $dbpassword      = "";              //database password.
+public $dbname          = "";              //database name.
+public $dbCharset       = "UTF8";          //recommended character set UTF8
 ```
 
 
