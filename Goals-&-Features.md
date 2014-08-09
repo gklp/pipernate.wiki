@@ -25,8 +25,8 @@ if you want to write native sql query, you can do this with Native API.
 
 * executeQuery
 * getQueryResultFetchArray
-* resultCount
 * getQueryAffectedRows
+* resultCount
 * setRealEscapeString
 * connectionClose
 
