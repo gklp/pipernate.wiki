@@ -35,3 +35,17 @@ For the following examples, the above objects were taken as base.
 | fields        | fields($columns, $alias = null)                         |    
 | in            | in($columnName, $inParameters)                          |   
 | like          | like($columnName, $likeParameter)                       |   
+
+Basic usage examples,
+
+_where_
+
+```PHP
+$criteria->where("id", 1);
+$criteria->where("id>", 1);
+$criteria->where("id<", 1); 
+$criteria->where("id<>", 1); 
+$criteria->where("id<=", 1);
+$criteria->where("id>=", 1);
+$criteria->where("id!=", 1);
+```
