@@ -70,12 +70,10 @@ class members extends Model{
     global $dbservice;
     global $members;
     global $criteria;
-        
-    if(!empty($id)){
-        $criteria->where("id",$id);
-        return $members = $dbservice->select($criteria);
-      } 
-    }
+
+    $criteria->where("id",$id);
+    return $members = $dbservice->select($criteria);    
+}
    
 var_dump(get_member(1)); //for testing
 ```
