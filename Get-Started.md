@@ -7,12 +7,11 @@ First of all, you must download source on Github.
 
 2) Edit your Config.php file.
 
-> Path> root / system / Config.php
-
-> Url Path> https://github.com/rckcode/pipernate/blob/master/system/Config.php
-
-
 ```PHP
+
+//comment for path
+//https://github.com/rckcode/pipernate/blob/master/system/Config.php
+
 public $dbDriver        = "MysqlDriver";   //şuan mevcut olan
 public $dburl           = "localhost";     //%99 böyledir
 public $dbusername      = "root";          //database kullanıcı adınız.
