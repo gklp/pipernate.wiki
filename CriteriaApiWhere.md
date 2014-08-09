@@ -1,12 +1,13 @@
-**where($column, $value)**
+> **where($column, $value)**
 
 The where clause is created for the following piece of code is as follows.
 
-Native query
+**Native SQL:**
 > ```SQL
 > SELECT FROM members WHERE (id > '1');
 > ```
 
+**PHP:**
 ```PHP
  $members = new members(); 
  $criteria =  new Criteria($members);
@@ -15,7 +16,7 @@ Native query
  print_r($dbservice->select($criteria));
 ```
 
-OUT:
+**OUT:**
 ```PHP
 ArrayList Object
 (
