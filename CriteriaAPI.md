@@ -38,7 +38,7 @@ For the following examples, the above objects were taken as base.
 
 Basic usage examples,
 
-_where_ more detail >
+_where_ more detail > [[CriteriaApiWhere]]
 ```PHP
 $criteria->where("id", 1);
 $criteria->where("id>", 1);
@@ -49,40 +49,40 @@ $criteria->where("id>=", 1);
 $criteria->where("id!=", 1);
 ```
 
-_limit_  more detail >
+_limit_  more detail > [[CriteriaApiLimit]]
 
 ```PHP
 $criteria->limit(0, 10);
 ```  
 
-_orderBy_ more detail >
+_orderBy_ more detail > [[CriteriaApiOrderBy]]
 
 ```PHP
 $criteria->orderBy("id", "DESC");
 ```  
 
-_distinct_ more detail >
+_distinct_ more detail > [[CriteriaApiDistinct]]
 
 ```PHP
 $criteria->distinct("id");
 $criteria->distinct("id", "id-alias");
 ```  
 
-_count_ more detail >
+_count_ more detail > [[CriteriaApiCount]]
 
 ```PHP
 $criteria->count("id");
 $criteria->count("id", "totalCount");
 ```  
 
-_sum_  more detail >
+_sum_  more detail > [[CriteriaApiSum]]
 
 ```PHP
 $criteria->sum("id");
 $criteria->sum("id", "totalSumValue");
 ``` 
 
-`fields` more detail >
+`fields` more detail > [[CriteriaApiFields]]
 
 ```PHP
 $criteria->fields("id,name");
@@ -90,13 +90,13 @@ $criteria->fields("id");
 $criteria->fields("id,name","id-alias,name-alias");
 ``` 
 
-_in_ more detail >
+_in_ more detail > [[CriteriaApiIn]]
 
 ```PHP
 $criteria->in("id",Array(1,2...) );
 ```
 
-_like_ more detail >
+_like_ more detail > [[CriteriaApiLike]]
 
 ```PHP
 $criteria->like($name, "%go");
