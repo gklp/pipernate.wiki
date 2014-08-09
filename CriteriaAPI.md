@@ -1,14 +1,45 @@
 You don't write no more, native sql query. Criteria API helps to you. 
 
-* CriteriaApiDelete 
-* CriteriaApiUpdate 
-* CriteriaApiInsert 
-* CriteriaApiWhere 
-* CriteriaApiLike 
-* CriteriaApiIn 
-* CriteriaApiFields 
-* CriteriaApiSum 
-* CriteriaApiCount 
-* CriteriaApiLimit 
-* CriteriaApiDistinct 
-* CriteriaApiOrderBy 
+Previously, a sql clause and it mysql_query() method to give the results back to the calling related variables directly or throwing in the relevant fields . A classic, the following sql statement, from the block of code, let's follow.
+
+```PHP
+ $sqlString = " select * from members where id = $id ";
+```
+
+It has the following structure by converting your sql clauses of, and saved more easy, understandable and easy maintenance can be done.
+
+```PHP
+ $members = new members(); 
+ $criteria =  new Criteria($members); 
+ $criteria->where("id",$id); 
+ $dbservice->select($criteria); 
+
+ //SQL OUT: SELECT  * FROM members WHERE (`id` = '1');
+```
+The Model and criteria of the object once to create and use it all the time. Criteria under all supported the case below you can see from the table.
+
+```PHP
+ $criteria =  new Criteria($objectModel);
+```
+
+For the following examples, the above objects were taken as base.
+
+| CriteriaAPI   | Criteria Syntax                                         | Usage |
+| ------------- |---------------------------------------------------------|-------|
+| where         | where($column, $value)                                  | ````PHP
+$criteria->where("id", 1);
+$criteria->where("id>", 1); 
+$criteria->where("id<", 1); 
+$criteria->where("id<>", 1);
+$criteria->where("id<=", 1); 
+$criteria->where("id>=", 1);
+$criteria->where("id!=", 1);
+```` |
+| limit         | limit($limitFrom, $limitCount)                          |   $12 |
+| orderBy       | orderBy($column, $orderType = "ASC") // default ASC     |    $1 |
+| distinct      | distinct($column, $alias = null)                        |    $1 |
+| count         | count($column, $alias = null)                           |    $1 |
+| sum           | sum($column, $alias = null)                             |    $1 |
+| fields        | fields($columns, $alias = null)                         |    $1 |
+| in            | in($columnName, $inParameters)                          |    $1 |
+| like          | like($columnName, $likeParameter)                       |    $1 |
