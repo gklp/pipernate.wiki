@@ -58,7 +58,48 @@ $criteria->limit(0, 10);
 _orderBy_ more detail >
 
 ```PHP
-  $criteria->orderBy("id", "DESC");
+$criteria->orderBy("id", "DESC");
 ```  
 
 _distinct_ more detail >
+
+```PHP
+$criteria->distinct("id");
+$criteria->distinct("id", "id-alias");
+```  
+
+_count_ more detail >
+
+```PHP
+$criteria->count("id");
+$criteria->count("id", "totalCount");
+```  
+
+_sum_  more detail >
+
+```PHP
+$criteria->sum("id");
+$criteria->sum("id", "totalSumValue");
+``` 
+
+`fields` more detail >
+
+```PHP
+$criteria->fields("id,name");
+$criteria->fields("id");
+$criteria->fields("id,name","id-alias,name-alias");
+``` 
+
+_in_ more detail >
+
+```PHP
+$criteria->in("id",Array(1,2...) );
+```
+
+_like_ more detail >
+
+```PHP
+$criteria->like($name, "%go");
+$criteria->like($name, "go%");
+$criteria->like($name, "%go%");
+```
