@@ -3,5 +3,5 @@
   * **Developer's Guide**
     * [[Introduction|Introduction]]
       * [[Goals & Features]]
-      * [[Get started]]
+      * [[Get Started]]
       
