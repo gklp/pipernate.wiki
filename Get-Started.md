@@ -5,8 +5,6 @@ First of all, you must download source on Github.
 
 1) Create your database and tables. Pipernate supports Mysql Driver for now.
 
-
-
 2) Edit your Config.php file.
 
 ```PHP
@@ -21,8 +19,6 @@ public $dbpassword      = "";              //database password.
 public $dbname          = "";              //database name.
 public $dbCharset       = "UTF8";          //recommended character set UTF8
 ```
-
-
 
 3) If you connects successfuly to database, you must create your table object. 
 Do not this manuel, we has just written a tool for classes of models. That's name is ModelCreator.php, you can find it in **system/modelcreator/ModelCreator.php**.
@@ -78,7 +74,7 @@ var_dump(get_member(1)); //for testing
 5.2) For Classes
 
 ```PHP
-//member.service.php
+//member.services.php
 require_once '../system/DbService.php';  // core service class
 require_once MODELPATH.'members.php';    // model, at /models folders
 
@@ -100,7 +96,6 @@ var_dump(get_member(1));//for testing
 ```
 
 6) Result
-
 ```PHP
 
 object(ArrayList)#14 (1) {
