@@ -10,7 +10,7 @@ First of all, you must download source on Github.
 ```PHP
 
 //comment for path
-//https://github.com/rckcode/pipernate/blob/master/system/Config.php
+//master/system/Config.php
 
 public $dbDriver        = "MysqlDriver";   //Driver Name
 public $dburl           = "localhost";     //%99 like this
@@ -52,7 +52,7 @@ class members extends Model{
 
 ```PHP
  //member.functions.php
- require_once '../system/DbService.php';  // core service class
+ require_once '../system/Connector.php';  // pipernate connector
  require_once MODELPATH.'members.php';    // model, at /models folders
   
  $members = new members();                // object of model
